@@ -23,15 +23,35 @@ Computer Science student and **Software Engineer** skilled in algorithms, data s
 
 ---
 
-## 📊 Player Telemetry
+## &lt;/&gt; Tech Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,git,github,cpp,java,python,vscode,react,vite,firebase,js,tensorflow,opencv,sklearn,latex" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
+## 📊 Player Telemetry & GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MostafaAlshennawy1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Mostafa's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MostafaAlshennawy1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=MostafaAlshennawy1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Mostafa's GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MostafaAlshennawy1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MostafaAlshennawy1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostafaAlshennawy1/MostafaAlshennawy1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MostafaAlshennawy1/MostafaAlshennawy1/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/MostafaAlshennawy1/MostafaAlshennawy1/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
