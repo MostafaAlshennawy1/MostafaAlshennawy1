@@ -1,29 +1,31 @@
 <div align="center">
 
-# 🎮 PLAYER PROFILE: MOSTAFA ALSHENNAWY
+# Mostafa Tarek Mahmoud (Mostafa Alshennawy)
 
 <a href="https://github.com/MostafaAlshennawy1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=CLASS%3A+SOFTWARE+ENGINEER;SUBCLASS%3A+FLUTTER+%26+AI+SYSTEMS+DEVELOPER;COMPETITIVE+PROGRAMMER+%7C+ECPC+FINALIST+(2026);ICPC+EELU+LEADER%2C+MENTOR+%26+PROBLEM+SETTER" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+%26+AI+Systems+Developer;Competitive+Programmer+%7C+ECPC+Finalist+(2026);Leader%2C+Mentor+%26+Problem+Setter+%40+ICPC+EELU" alt="Mostafa Alshennawy Roles" />
 </a>
 
-📍 **Server:** Egypt &nbsp;|&nbsp; 🛡️ **Guild:** ICPC EELU Community &nbsp;|&nbsp; 🏆 **Badge:** ECPC Finalist (2026)
+Egypt &nbsp;·&nbsp; Computer Science &nbsp;·&nbsp; Mobile, Web & AI Systems
 
-[![Profile Views](https://komarev.com/ghpvc/?username=MostafaAlshennawy1&color=58A6FF&style=for-the-badge&label=PLAYER+VISITS)](https://github.com/MostafaAlshennawy1)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-tarek-97b88a2b6/)
-[![Codeforces](https://img.shields.io/badge/CODEFORCES-ARENA-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/MostafaAlshennawy)
-[![Email](https://img.shields.io/badge/EMAIL-SEND_QUEST-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mostafat.alshennawy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mostafa_Tarek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-tarek-97b88a2b6/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-MostafaAlshennawy-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/MostafaAlshennawy)
+[![Email](https://img.shields.io/badge/Email-mostafat.alshennawy%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mostafat.alshennawy@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=MostafaAlshennawy1&color=30363D&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/MostafaAlshennawy1)
 
 </div>
 
 ---
 
-## 🕹️ Character Lore
+## About Me
 
-> *"A Computer Science student and Software Engineer skilled in algorithms, data structures, and full-cycle software development across mobile, web, desktop, and AI systems. Experienced in building scalable cross-platform apps, real-time computer vision models, and evaluating ML datasets. Technical leader as an ICPC Mentor, Problem Setter, and ECPC Finalist (2026), delivering clean, high-performance code in Python, C++, Dart, and Java."*
+Computer Science student and **Software Engineer** with a strong foundation in algorithms, data structures, and full-cycle software development across mobile, web, desktop, and AI systems. Experienced in building scalable cross-platform applications, real-time computer vision models, and evaluating machine learning datasets.
+
+Currently serving as a **Leader, Mentor, and Problem Setter** at the **ICPC EELU Community**, and an **ECPC Finalist (2026)** focused on writing clean, maintainable, and high-performance code in **Python**, **C++**, **Dart**, and **Java**.
 
 ---
 
-## 📊 Player Telemetry & GitHub HUD
+## GitHub Analytics
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MostafaAlshennawy1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Mostafa's GitHub Stats" />
@@ -36,126 +38,98 @@
 
 ---
 
-## 🌳 Interactive Skill Tree *(Click to Expand Branches)*
+## Technical Skills
+
+| Domain | Technologies & Competencies |
+| :--- | :--- |
+| **Programming Languages** | `Python` · `C++` · `Dart` · `Java` · `JavaScript` · `SQL` |
+| **App & Web Development** | `Flutter` · `React` · `Vite` · `Firebase` · `REST APIs (Dio)` · `Java Swing` · `OOP` |
+| **AI & Data Engineering** | `TensorFlow` · `Keras` · `OpenCV` · `Scikit-learn` · `Computer Vision` · `NLP` · `Model Evaluation` |
+| **Tools & Environments** | `Git` · `GitHub` · `Google Colab` · `VS Code` · `Android Studio` · `SQL Server` · `LaTeX (Overleaf)` |
+| **Core Competencies** | `Algorithmic Problem Solving` · `Data Structures` · `Code Review & Testing` · `System Optimization` · `Technical Mentoring` |
+
+---
+
+## Featured Projects
+
+> Click any project below to view its architecture and engineering highlights.
 
 <details open>
-<summary><b>⚔️ Branch 1: Core Languages</b> — <code>Python</code> · <code>C++</code> · <code>Dart</code> · <code>Java</code> · <code>JavaScript</code> · <code>SQL</code></summary>
+<summary><b>EELU Seniors 2027 — Digital Yearbook & Memory Gallery</b> &nbsp;|&nbsp; <code>React</code> · <code>Vite</code> · <code>Firebase</code></summary>
 <br>
 
-- **Python** — AI/ML pipelines, computer vision, problem solving, code reviews
-- **C++** — Competitive programming, algorithms, data structures, problem setting
-- **Dart** — Cross-platform mobile applications with Flutter
-- **Java** — Object-oriented desktop applications (Java Swing)
-- **JavaScript & SQL** — Modern web apps & relational database systems
+- **Stack:** `React`, `Vite`, `JavaScript`, `React Router`, `Firebase`, `ImgBB API`
+- **Overview:** Built a digital yearbook web application featuring a graduation countdown, milestone timeline, class statistics, and lightbox galleries, backed by Firebase state management, an admin panel, and client-side image compression.
 
 </details>
 
 <details>
-<summary><b>📱 Branch 2: App & Web Crafting</b> — <code>Flutter</code> · <code>React</code> · <code>Vite</code> · <code>Firebase</code></summary>
+<summary><b>Cross-Platform E-Commerce Mobile Application</b> &nbsp;|&nbsp; <code>Flutter</code> · <code>Dart</code> · <code>REST API</code></summary>
 <br>
 
-- **Mobile:** `Flutter`, `Dart`, `REST APIs (Dio)`, `Widget Testing`
-- **Web:** `React`, `Vite`, `JavaScript`, `React Router`, `Firebase`, `ImgBB API`
-- **Desktop & Architecture:** `Java Swing`, `SQL Server`, `Object-Oriented Design (OOP)`
+- **Stack:** `Flutter`, `Dart`, `REST API (Dio)`
+- **Overview:** Developed a responsive mobile storefront integrating external REST APIs for dynamic product catalog fetching, structured state management, and clean user workflows.
 
 </details>
 
 <details>
-<summary><b>🧠 Branch 3: AI & Data Engineering</b> — <code>TensorFlow</code> · <code>Keras</code> · <code>OpenCV</code> · <code>Scikit-learn</code></summary>
+<summary><b>Real-Time Facial Expression Recognition System</b> &nbsp;|&nbsp; <code>Python</code> · <code>TensorFlow</code> · <code>OpenCV</code></summary>
 <br>
 
-- **Domains:** Computer Vision, NLP, CNNs
-- **Pipeline Skills:** Dataset Curation & Model Evaluation, Real-Time Inference
+- **Stack:** `Python`, `TensorFlow / Keras`, `OpenCV`, `CNN`
+- **Overview:** Developed and trained a Convolutional Neural Network (CNN) on the FER-2013 dataset to classify human facial expressions in real time via webcam feeds.
 
 </details>
 
 <details>
-<summary><b>🎒 Branch 4: Equipped Gear & Passive Buffs</b> — <code>Git</code> · <code>VS Code</code> · <code>Android Studio</code></summary>
+<summary><b>Desktop Car Rental Management System</b> &nbsp;|&nbsp; <code>Java Swing</code> · <code>SQL Server</code></summary>
 <br>
 
-- **Tools & Environments:** `Git`, `GitHub`, `Google Colab`, `VS Code`, `Android Studio`, `SQL Server`, `LaTeX (Overleaf)`
-- **Passive Buffs:** Algorithmic Problem Solving, Data Structures, Code Review & Testing, System Optimization, Technical Mentoring
+- **Stack:** `Java Swing`, `SQL Server`
+- **Overview:** Designed a relational database-backed desktop application handling vehicle inventory management, customer booking lifecycles, and automated late-fee calculations.
+
+</details>
+
+<details>
+<summary><b>BMI Calculator & Interactive Greeting Mobile Apps</b> &nbsp;|&nbsp; <code>Flutter</code> · <code>Dart</code> · <code>Widget Testing</code></summary>
+<br>
+
+- **Stack:** `Flutter`, `Dart`, `Widget Testing`
+- **Overview:** Built a dark-themed BMI Calculator app featuring interactive gender cards, custom height sliders, and real-time health score computation, alongside an animated greeting app verified with automated Flutter widget tests.
 
 </details>
 
 ---
 
-## 📜 Quest Log *(Click Any Quest to Inspect Loot)*
-
-<details>
-<summary><b>🌟 Quest #1: EELU Seniors 2027 — Digital Yearbook & Memory Gallery</b> <code>[COMPLETED]</code></summary>
-<br>
-
-- **Loadout:** `React` · `Vite` · `JavaScript` · `React Router` · `Firebase` · `ImgBB API`
-- **Mission Summary:** Built a digital yearbook web app featuring a graduation countdown, milestone timeline, class statistics, and lightbox galleries, backed by Firebase state, an admin panel, and client-side image compression.
-
-</details>
-
-<details>
-<summary><b>🛒 Quest #2: Cross-Platform E-Commerce Mobile Application</b> <code>[COMPLETED]</code></summary>
-<br>
-
-- **Loadout:** `Flutter` · `Dart` · `REST API (Dio)`
-- **Mission Summary:** Developed a responsive mobile storefront integrating external REST APIs for dynamic product catalog fetching, structured state management, and clean user workflows.
-
-</details>
-
-<details>
-<summary><b>🚗 Quest #3: Desktop Car Rental Management System</b> <code>[COMPLETED]</code></summary>
-<br>
-
-- **Loadout:** `Java Swing` · `SQL Server`
-- **Mission Summary:** Designed a relational database-backed desktop application handling vehicle inventory management, customer booking lifecycles, and automated late-fee calculations.
-
-</details>
-
-<details>
-<summary><b>💪 Quest #4: BMI Calculator & Interactive Greeting Mobile Apps</b> <code>[COMPLETED]</code></summary>
-<br>
-
-- **Loadout:** `Flutter` · `Dart` · `Widget Testing`
-- **Mission Summary:** Built a dark-themed BMI Calculator app featuring interactive gender cards, custom height sliders, and real-time health score computation, alongside an animated greeting app verified with automated Flutter widget tests.
-
-</details>
-
-<details>
-<summary><b>👁️ Quest #5: Real-Time Facial Expression Recognition System</b> <code>[COMPLETED]</code></summary>
-<br>
-
-- **Loadout:** `Python` · `TensorFlow / Keras` · `OpenCV` · `CNN`
-- **Mission Summary:** Developed and trained a Convolutional Neural Network (CNN) on the FER-2013 dataset to classify human facial expressions in real time via webcam feeds.
-
-</details>
-
----
-
-## 🛡️ Guild & Co-Op Leadership
+## Experience & Leadership
 
 ### **Leader, Mentor & Problem Setter** — *ICPC EELU Community* `(2025 – Present)`
-- 🧩 Design and validate original algorithmic problems and edge-case test suites (**Dynamic Programming**, **Graph Theory**, **Bitmasking**) while reviewing student code in **C++** and **Python**.
-- 🎓 Mentor university teams on algorithms and clean software practices, and automate progress tracking using **Google Apps Script**.
+- Design and validate original algorithmic problems and edge-case test suites (**Dynamic Programming**, **Graph Theory**, **Bitmasking**) while reviewing student code in **C++** and **Python**.
+- Mentor university teams on algorithms and clean software engineering practices, and automate progress tracking using **Google Apps Script**.
 
 ---
 
-## 🏆 Trophy Case & Unlocked Achievements
+## Certifications & Achievements
 
-| Trophy | Event / Certification | Year |
+| Achievement / Certification | Details | Year |
 | :--- | :--- | :---: |
-| 🥇 **ECPC Finalist** | Qualified for & competed in the national ECPC Finals | `2026` |
-| 🚀 **Hackathon Explorer** | NASA Space Apps Challenge — Assiut Local Hackathon | `2025` |
-| 📱 **Flutter Specialist** | Flutter Camp Certification — Intensive Training with Atomika | `2025` |
+| **ECPC Finals** | Qualified for and competed in the Egyptian Collegiate Programming Contest (ECPC) Finals | `2026` |
+| **NASA Space Apps Challenge** | Participant — Assiut Local Hackathon | `2025` |
+| **Flutter Camp Certification** | Completed intensive cross-platform software development training with Atomika | `2025` |
 
 ---
 
-<details>
-<summary><b>🕹️ [PRESS START] — Unlock Secret Co-Op Menu</b></summary>
-<br>
+## Education
 
-Looking to team up for a software engineering role, mobile/AI build, or algorithmic challenge?
+**Bachelor of Computer Science** — *Egyptian E-Learning University (EELU), Assiut, Egypt*  
+Expected Graduation: **2027**
 
-- 💼 **LinkedIn:** [Mostafa Tarek](https://www.linkedin.com/in/mostafa-tarek-97b88a2b6/)
-- 🐙 **GitHub:** [MostafaAlshennawy1](https://github.com/MostafaAlshennawy1)
-- ⚔️ **Codeforces:** [MostafaAlshennawy](https://codeforces.com/profile/MostafaAlshennawy)
-- 📧 **Email:** `mostafat.alshennawy@gmail.com`
+---
 
-</details>
+<div align="center">
+  <b>Open to Software Engineering, Flutter, and AI Engineering opportunities.</b><br>
+  <a href="https://www.linkedin.com/in/mostafa-tarek-97b88a2b6/">LinkedIn</a> ·
+  <a href="https://github.com/MostafaAlshennawy1">GitHub</a> ·
+  <a href="https://codeforces.com/profile/MostafaAlshennawy">Codeforces</a> ·
+  <a href="mailto:mostafat.alshennawy@gmail.com">mostafat.alshennawy@gmail.com</a>
+</div>
