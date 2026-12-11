@@ -129,31 +129,6 @@ Computer Science student and **Software Engineer** skilled in algorithms, data s
 
 ---
 
-## 🛡️ Guild Leadership
-
-### **Leader, Mentor & Problem Setter** — *ICPC EELU Community* `(2025 – Present)`
-- Design and validate original algorithmic problems and edge-case test suites (**Dynamic Programming**, **Graph Theory**, **Bitmasking**) while reviewing student code in **C++** and **Python**.
-- Mentor university teams on algorithms and clean software engineering practices, and automate progress tracking using **Google Apps Script**.
-
----
-
-## 🏆 Unlocked Achievements
-
-| Trophy | Achievement / Certification | Year |
-| :--- | :--- | :---: |
-| 🥇 **ECPC Finalist** | Qualified for and competed in the Egyptian Collegiate Programming Contest Finals | `2026` |
-| 🚀 **Hackathon Explorer** | NASA Space Apps Challenge — Assiut Local Hackathon Participant | `2025` |
-| 📱 **Flutter Specialist** | Flutter Camp Certification — Intensive Training with Atomika | `2025` |
-
----
-
-## 🎓 Education
-
-**Bachelor of Computer Science** — *Egyptian E-Learning University (EELU), Assiut, Egypt*  
-Expected Graduation: **2027**
-
----
-
 <details>
 <summary><b>🕹️ [PRESS START] — Co-Op & Contact Menu</b></summary>
 <br>
